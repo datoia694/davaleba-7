@@ -1,0 +1,81 @@
+.navbar {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.left-side {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  color: #696969;
+  cursor: pointer;
+}
+.right-side {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.register {
+  text-decoration: none;
+  color: #696969;
+  border: 2px solid #696969;
+  padding: 10px 20px;
+  border-radius: 12px;
+}
+.register:hover {
+      color: rgb(255, 255, 255);
+  background-color: blue;
+   transform: translateY(-5px);
+}
+.register:active{
+     transform: translateY(-2px);
+}
+.login{
+  text-decoration: none;
+  color: #696969;
+  border: 2px solid #696969;
+  padding: 10px 20px;
+  border-radius: 12px;
+}
+.login:hover{
+      color: rgb(255, 255, 255);
+  background-color: blue;
+   transform: translateY(-5px);
+}
+.login:active{
+    transform: translateY(-2px);
+}
+h1{
+    font-size: 100px;
+}
+.justdiv{
+    padding: 70px;
+}
+span{
+    color: #696969;
+    font-size: 20px;
+}
+.learn{
+      text-decoration: none;
+  color: #ffffff;
+  background-color: black;
+  padding: 10px 20px;
+  border-radius: 12px;
+}
+.learn:hover{
+transform: translateY(-5px);
+}
+.learn:active{
+    transform: translateY(-2px);
+}
+.main{
+    justify-content: center;
+    display: flex;
+}
